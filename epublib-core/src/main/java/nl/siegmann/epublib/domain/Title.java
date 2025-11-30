@@ -46,4 +46,10 @@ public class Title {
     public int hashCode() {
         return Objects.hash(value, type);
     }
+
+    @Override 
+    public String toString()
+    {
+        return getValue();
+    }
 }
